@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070709">
+  <meta name="description" content="荆楚文物视觉符号的当代转译设计">
+  <meta name="author" content="巫光鑫-Andy Wu">
+  <meta property="og:title" content="荆楚复象 · 循环版">
+  <meta property="og:description" content="荆楚文物视觉符号的当代转译设计">
+  <meta property="og:type" content="website">
+  <title>荆楚复象 · 循环版</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <main class="exhibit" aria-label="荆楚复象">
+    <div id="stage" class="stage" aria-label="交互点云。拖动改变视角，轻点切换纹样，双指开合缩放。" role="img"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand">
+        <span class="seal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-text">
+          <b>荆楚复象</b>
+          <span class="subtitle">荆楚文物视觉符号的当代转译设计</span>
+          <span class="author">巫光鑫-Andy Wu</span>
+        </span>
+      </div>
+      <div class="actions">
+        <button id="play" class="action" type="button" title="空格键暂停或继续展演">
+          <span id="play-icon" class="pause" aria-hidden="true"></span><span id="play-label">暂停展演</span>
+        </button>
+        <button id="fullscreen" class="icon-button" type="button" aria-label="全屏" title="全屏">
+          <span class="corners" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+    <section class="exhibit-copy" aria-label="当前纹样">
+      <div class="chapter-panel" id="chapter-panel">
+        <div class="chapter-number"><span id="chapter-number">01</span><span class="divider"></span><span>03</span></div>
+        <h1 id="chapter-name">鸣</h1>
+        <p class="transliteration" id="chapter-en">MÍNG</p>
+        <p class="caption" id="chapter-caption">虎座鸟架鼓纹样</p>
+      </div>
+      <div class="chapter-panel chapter-incoming" id="chapter-incoming" aria-hidden="true">
+        <div class="chapter-number"><span></span><span class="divider"></span><span>03</span></div>
+        <span class="chapter-title"></span>
+        <p class="transliteration"></p>
+        <p class="caption"></p>
+      </div>
+    </section>
+    <div id="loading" class="loading" role="status">正在读取纹样像素<span>···</span></div>
+    <div class="view-controls">
+      <div class="depth" aria-label="纹样层次">
+        <div class="depth-line">
+          <label for="depth">空间分层</label>
+          <output id="depth-value" for="depth">00%</output>
+        </div>
+        <input id="depth" type="range" min="0" max="100" value="0" aria-label="空间分层">
+      </div>
+      <div class="utility-controls">
+        <div class="zoom-controls" role="group" aria-label="缩放视图">
+          <button id="zoom-out" class="icon-button" type="button" aria-label="缩小" title="缩小">−</button>
+          <output id="zoom-value" aria-label="缩放比例">100%</output>
+          <button id="zoom-in" class="icon-button" type="button" aria-label="放大" title="放大">+</button>
+        </div>
+        <button id="music" class="icon-button music-control" type="button" aria-label="展演音乐" aria-pressed="false" title="开启音乐">♫</button>
+      </div>
+    </div>
+    <footer class="bottom">
+      <nav class="chapters" aria-label="选择纹样">
+        <button type="button" data-chapter="0" aria-current="true"><span class="tab-no">01</span><span class="tab-name">鸣</span><span class="tab-en">MÍNG</span><span class="progress"></span></button>
+        <button type="button" data-chapter="1"><span class="tab-no">02</span><span class="tab-name">织</span><span class="tab-en">ZHĪ</span><span class="progress"></span></button>
+        <button type="button" data-chapter="2"><span class="tab-no">03</span><span class="tab-name">容</span><span class="tab-en">RÓNG</span><span class="progress"></span></button>
+      </nav>
+      <p class="hint desktop-hint"><span>拖动 <b>转视角</b></span><span>点击 <b>换纹样</b></span><span>滚动 <b>调分层</b></span><span>Ctrl＋滚轮 <b>缩放</b></span></p>
+      <p class="hint touch-hint"><span>单指拖动 <b>转视角</b></span><span>轻点 <b>换纹样</b></span><span>双指开合 <b>缩放</b></span></p>
+    </footer>
+    <div class="sr-only" id="announcer" role="status"></div>
+  </main>
+</body>
+</html>
