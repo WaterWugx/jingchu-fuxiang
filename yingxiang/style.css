@@ -63,7 +63,7 @@ button:focus-visible, input:focus-visible { outline: 1px solid var(--accent); ou
 .chapter-number { display: flex; align-items: center; gap: 8px; color: var(--mute); font: 12px var(--mono); letter-spacing: .1em; }
 .chapter-number span:first-child { color: var(--accent); }
 .divider { display: block; width: 22px; height: 1px; background: var(--edge); }
-h1, .chapter-title { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 5.36cqi, 102px); line-height: 1.07; margin: 11px 0 7px -.04em; white-space: pre-line; }
+h1, .chapter-title { display: block; min-block-size: 2.14em; align-content: center; font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 5.36cqi, 102px); line-height: 1.07; margin: 11px 0 7px -.04em; white-space: pre-line; }
 .transliteration { font: 13px var(--mono); letter-spacing: .27em; color: var(--accent); margin: 0 0 22px; }
 .caption { font-size: 14px; letter-spacing: .11em; margin: 0; color: #c1b9c2; }
 .loading { position: absolute; top: 47%; left: 56%; transform: translate(-50%, -50%); white-space: nowrap; color: #c6c0c9; font-size: 14px; letter-spacing: .17em; }
